@@ -1,0 +1,112 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fff5f7; /* Pink sangat muda */
+    color: #444;
+    padding: 20px;
+}
+
+/* Container untuk Box Login & Konten */
+.login-box, .container {
+    background: #ffffff;
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(255, 182, 193, 0.3); /* Shadow warna pink soft */
+    border: 1px solid #ffe4e8;
+}
+
+/* Judul */
+h1, h2 {
+    color: #ff8fa3; /* Warna Pink Khas K-Fashion */
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Form Input */
+input[type="text"], input[type="password"], select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ffd1dc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #ff8fa3;
+    box-shadow: 0 0 5px rgba(255, 143, 163, 0.5);
+}
+
+/* Tombol */
+button, .btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff8fa3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff758f;
+    transform: translateY(-2px);
+}
+
+/* Tabel (Untuk Dashboard Admin) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+table th {
+    background-color: #ffccd5;
+    color: #880d1e;
+    padding: 15px;
+    text-align: left;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #ffe4e8;
+}
+
+table tr:hover {
+    background-color: #fff0f3;
+}
+
+/* Link */
+a {
+    color: #ff8fa3;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+.logo {
+    color: #ff8fa3;
+    font-weight: bold;
+    font-size: 28px;
+    letter-spacing: 2px; /* Memberikan jarak antar huruf agar lebih elegan */
+    text-transform: uppercase; /* Membuat huruf besar semua agar terlihat seperti brand mahal */
+    font-family: 'Playfair Display', serif; /* Jika ingin pakai font yang lebih cantik */
+}
